@@ -1,0 +1,6 @@
+trashnet_class,waste_material,recycling_mtco2e_per_short_ton,landfill_mtco2e_per_short_ton,source
+cardboard,Corrugated Containers,-3.14,0.18,EPA WARM v16 (Dec 2023) Exhibit 1-1
+glass,Glass,-0.28,0.02,EPA WARM v16 (Dec 2023) Exhibit 1-1
+metal,Mixed Metals,-4.39,0.02,EPA WARM v16 (Dec 2023) Exhibit 1-1
+paper,Mixed Paper (general),-3.55,0.07,EPA WARM v16 (Dec 2023) Exhibit 1-1
+plastic,Mixed Plastics,-0.93,0.02,EPA WARM v16 (Dec 2023) Exhibit 1-1
